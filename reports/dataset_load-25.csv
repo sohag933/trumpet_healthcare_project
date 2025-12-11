@@ -1,0 +1,28 @@
+metric,avg,min,max,median,p90,p95,count,rate
+iteration_duration,1489.461093,1439.4498,2377.1458,,1506.2257,1573.1336,,
+http_req_failed,,,,,,,,1
+request_count,,,,,,,2040,33.19903596
+http_reqs,,,,,,,2040,33.19903596
+http_req_connecting,2.534002892,0,209.9473,,0,0,,
+response_time,237.4626897,191.664,582.7944,,266.39312,285.86113,,
+data_received,,,,,,,7897725,128527.8707
+data_sent,,,,,,,791841,12886.44992
+checks,,,,,,,,0
+http_req_tls_handshaking,3.792393824,0,366.4561,,0,0,,
+http_req_duration,237.4626897,191.664,582.7944,,266.39312,285.86113,,
+fail_count,,,,,,,2040,33.19903596
+http_req_receiving,1.984393431,0,19.6586,,6.62031,8.780285,,
+cpu_usage,0,0,0,,0,0,,
+http_req_blocked,6.33445848,0,573.5851,,0,0,,
+http_req_sending,0.34416701,0,13.0536,,0.74476,0.81911,,
+iterations,,,,,,,1020,16.59951798
+http_req_waiting,235.1341293,191.664,582.7944,,263.90284,282.43886,,
+vus,,10,25,,,,,
+vus_max,,25,25,,,,,
+,,,,,,,,
+===== TEST RESULT SUMMARY =====,,,,,,,,
+Total Requests,2040,,,,,,,
+Passed Requests,0,,,,,,,
+Failed Requests,2040,,,,,,,
+Pass Rate (%),0,,,,,,,
+Fail Rate (%),100,,,,,,,

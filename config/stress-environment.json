@@ -1,0 +1,6 @@
+{
+    "baseUrl": "https://trumpetqa.technovativesolutions.co.uk:9000",
+    "defaultHeaders": {
+        "Content-Type": "application/json"
+    }
+}

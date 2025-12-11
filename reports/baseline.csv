@@ -1,0 +1,29 @@
+metric,avg,min,max,median,p90,p95,count,rate
+http_req_duration,433.33085,238.6713,627.9904,,589.05849,608.524445,,
+request_count,,,,,,,2,0.8742564776503763
+success_count,,,,,,,1,0.43712823882518814
+response_time,433.33085,238.6713,627.9904,,589.05849,608.524445,,
+vus_max,,1,1,,,,,
+http_req_duration{expected_response:true},627.9904,627.9904,627.9904,,627.9904,627.9904,,
+http_req_connecting,99.8787,0,199.7574,,179.78166,189.76952999999997,,
+http_req_sending,0.2735,0,0.547,,0.49230000000000007,0.5196500000000001,,
+http_req_failed,,,,,,,,0.5
+iteration_duration,2287.6582,2287.6582,2287.6582,,2287.6582,2287.6582,,
+iterations,,,,,,,1,0.43712823882518814
+vus,,1,1,,,,,
+http_req_blocked,209.73515,0,419.4703,,377.52327,398.496785,,
+cpu_usage,0,0,0,,0,0,,
+http_reqs,,,,,,,2,0.8742564776503763
+http_req_tls_handshaking,107.9966,0,215.9932,,194.39388,205.19353999999998,,
+fail_count,,,,,,,1,0.43712823882518814
+http_req_waiting,433.05735,238.6713,627.4434,,588.56619,608.0047950000001,,
+data_received,,,,,,,11697,5113.089009538226
+http_req_receiving,0,0,0,,0,0,,
+data_sent,,,,,,,1369,598.4285589516825
+
+===== TEST RESULT SUMMARY =====
+Total Requests,2
+Passed Requests,1
+Failed Requests,1
+Pass Rate (%),50.00
+Fail Rate (%),50.00

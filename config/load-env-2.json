@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://trumpetqa.technovativesolutions.co.uk:9000",
+  "duration": "5m",
+  "vus": 50,
+  "thresholds": {
+    "response_time": 3000,
+    "error_rate": 0.01,
+    "throughput": 10
+  }
+} 

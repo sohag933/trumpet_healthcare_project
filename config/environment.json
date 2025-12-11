@@ -1,0 +1,5 @@
+{
+  "baseUrl": "https://trumpetqa.technovativesolutions.co.uk:9000",
+  "vus": 3,
+  "duration": "30s"
+}

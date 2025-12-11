@@ -1,0 +1,17 @@
+{
+    "baseUrl": "https://trumpetqa.technovativesolutions.co.uk:9000",
+    "loginEndpoint": "/login/",
+    "testDuration": {
+        "rampUp": "1m",
+        "steady": "3m",
+        "rampDown": "1m"
+    },
+    "load": {
+        "vus": 25
+    },
+    "thresholds": {
+        "responseTime95": 2000,
+        "rpsMin": 5,
+        "errorRateMax": 0.01
+    }
+}
